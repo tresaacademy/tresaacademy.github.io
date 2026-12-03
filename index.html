@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Tresa Mini George | CBSE Class 10 Physics Crash Course</title>
+<meta name="description" content="A 16-hour live CBSE Class 10 Physics crash course with Dr. Tresa Mini George. 30 years of teaching. 100% board pass rate. Starts Dec 24, 2026.">
+<style>
+  :root {
+    --navy: #0f2542;
+    --navy-dark: #0a1a30;
+    --cream: #faf6ef;
+    --cream-dark: #f0e9db;
+    --gold: #c89b3c;
+    --gold-dark: #a37e2a;
+    --text: #1a1a1a;
+    --muted: #4a5568;
+    --border: #e2d9c4;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--text);
+    background: var(--cream);
+    -webkit-font-smoothing: antialiased;
+  }
+  .container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* HERO with staggered entry */
+  .hero {
+    background: var(--navy);
+    color: var(--cream);
+    padding: 80px 0 90px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero .tagline {
+    font-size: 16px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 20px;
+    font-weight: 600;
+    opacity: 0;
+    animation: slideUp 0.6s ease-out 0.1s forwards;
+  }
+  .hero h1 {
+    font-size: 40px;
+    line-height: 1.2;
+    font-weight: 700;
+    margin-bottom: 24px;
+    letter-spacing: -0.5px;
+    opacity: 0;
+    animation: slideUp 0.6s ease-out 0.3s forwards;
+  }
+  .hero .sub {
+    font-size: 19px;
+    color: #d8d3c8;
+    max-width: 600px;
+    margin: 0 auto 36px;
+    line-height: 1.55;
+    opacity: 0;
+    animation: slideUp 0.6s ease-out 0.5s forwards;
+  }
+  .hero .btn,
+  .hero .btn-small-note {
+    opacity: 0;
+    animation: slideUp 0.6s ease-out 0.7s forwards;
+  }
+  @keyframes slideUp {
+    from { opacity: 0; transform: translateY(16px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* BUTTON with hover lift */
+  .btn {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--navy-dark);
+    padding: 18px 36px;
+    font-size: 17px;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 2px 0 var(--gold-dark);
+  }
+  .btn:hover {
+    background: var(--gold-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(201, 155, 60, 0.3);
+  }
+  .btn:active { transform: translateY(0); box-shadow: 0 2px 0 var(--gold-dark); }
+  .btn-small-note {
+    display: block;
+    font-size: 15px;
+    color: #a8a295;
+    margin-top: 16px;
+  }
+
+  /* SECTIONS with fade-up on scroll */
+  section { padding: 70px 0; }
+  section:nth-of-type(even) { background: var(--cream-dark); }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+  }
+  .reveal.in-view {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  h2 {
+    font-size: 30px;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 28px;
+    letter-spacing: -0.3px;
+  }
+  h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--navy);
+    margin-bottom: 10px;
+  }
+  p { margin-bottom: 16px; color: var(--text); }
+
+  /* ABOUT */
+  .about {
+    display: flex;
+    gap: 32px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+  .about-photo {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    overflow: hidden;
+    border: 3px solid var(--gold);
+    box-shadow: 0 6px 20px rgba(15, 37, 66, 0.12);
+    transition: transform 0.3s;
+  }
+  .about-photo:hover { transform: scale(1.03); }
+  .about-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .about-body { flex: 1; min-width: 260px; }
+  .about-name {
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 8px;
+  }
+  .about-cred {
+    font-size: 17px;
+    color: var(--gold-dark);
+    font-weight: 600;
+    margin-bottom: 18px;
+  }
+
+  /* QUALIFIERS with staggered reveal */
+  .qualifiers {
+    list-style: none;
+    padding: 0;
+  }
+  .qualifiers li {
+    padding: 14px 0 14px 32px;
+    position: relative;
+    border-bottom: 1px solid var(--border);
+    font-size: 17px;
+    opacity: 0;
+    transform: translateX(-12px);
+    transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+  }
+  .qualifiers li:last-child { border-bottom: none; }
+  .qualifiers.in-view li { opacity: 1; transform: translateX(0); }
+  .qualifiers.in-view li:nth-child(1) { transition-delay: 0.05s; }
+  .qualifiers.in-view li:nth-child(2) { transition-delay: 0.15s; }
+  .qualifiers.in-view li:nth-child(3) { transition-delay: 0.25s; }
+  .qualifiers.in-view li:nth-child(4) { transition-delay: 0.35s; }
+  .qualifiers.in-view li:nth-child(5) { transition-delay: 0.45s; }
+  .qualifiers li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 14px;
+    color: var(--gold);
+    font-weight: 700;
+    font-size: 18px;
+  }
+
+  /* FEATURE TILES */
+  .tiles {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  .tile {
+    background: var(--cream);
+    padding: 24px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+  }
+  .tile:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(15, 37, 66, 0.08);
+    border-color: var(--gold);
+  }
+  .tile h3 {
+    font-size: 17px;
+    color: var(--gold-dark);
+    margin-bottom: 8px;
+  }
+  .tile p {
+    font-size: 16px;
+    margin: 0;
+    color: var(--text);
+  }
+
+  /* SCHEDULE */
+  .schedule-main {
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--navy);
+    margin-bottom: 8px;
+  }
+  .schedule-sub {
+    font-size: 17px;
+    color: var(--muted);
+    margin-bottom: 28px;
+  }
+  .dates {
+    list-style: none;
+    padding: 0;
+  }
+  .dates li {
+    padding: 12px 0;
+    border-bottom: 1px dashed var(--border);
+    font-size: 17px;
+  }
+  .dates li:last-child { border-bottom: none; }
+  .dates strong { color: var(--navy); }
+
+  /* PRICING with pulse */
+  .price-card {
+    background: var(--navy);
+    color: var(--cream);
+    padding: 40px 32px;
+    border-radius: 10px;
+    text-align: center;
+    margin: 30px 0 20px;
+    position: relative;
+    overflow: hidden;
+  }
+  .price-card::before {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(201, 155, 60, 0.08) 0%, transparent 50%);
+    pointer-events: none;
+  }
+  .price-free {
+    font-size: 17px;
+    color: #a8a295;
+    margin-bottom: 20px;
+    position: relative;
+  }
+  .price-main {
+    font-size: 48px;
+    font-weight: 700;
+    color: var(--gold);
+    margin-bottom: 6px;
+    letter-spacing: -1px;
+    position: relative;
+    display: inline-block;
+  }
+  .price-main.pulse { animation: pricePulse 0.8s ease-out; }
+  @keyframes pricePulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.08); }
+    100% { transform: scale(1); }
+  }
+  .price-main .currency { font-size: 32px; vertical-align: top; }
+  .price-sub {
+    font-size: 16px;
+    color: #d8d3c8;
+    margin-bottom: 30px;
+    position: relative;
+  }
+  .price-card .btn { display: inline-block; position: relative; }
+  .price-note {
+    font-size: 15px;
+    color: var(--muted);
+    text-align: center;
+    margin-top: 10px;
+  }
+
+  /* TRUST with counters */
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 24px;
+  }
+  .stat {
+    text-align: center;
+    padding: 24px 16px;
+    background: var(--cream);
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    transition: transform 0.25s, box-shadow 0.25s;
+  }
+  .stat:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(15, 37, 66, 0.08);
+  }
+  .stat-num {
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--gold-dark);
+    display: block;
+    margin-bottom: 6px;
+    font-variant-numeric: tabular-nums;
+  }
+  .stat-label {
+    font-size: 15px;
+    color: var(--muted);
+    line-height: 1.4;
+  }
+  .trust-line {
+    text-align: center;
+    font-size: 16px;
+    color: var(--muted);
+    font-style: italic;
+  }
+
+  /* FAQ */
+  .faq details {
+    border-bottom: 1px solid var(--border);
+    padding: 20px 0;
+    transition: background 0.2s;
+  }
+  .faq details:last-child { border-bottom: none; }
+  .faq summary {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--navy);
+    cursor: pointer;
+    list-style: none;
+    position: relative;
+    padding-right: 32px;
+    transition: color 0.2s;
+  }
+  .faq summary:hover { color: var(--gold-dark); }
+  .faq summary::after {
+    content: "+";
+    position: absolute;
+    right: 0;
+    top: -2px;
+    font-size: 24px;
+    color: var(--gold);
+    font-weight: 400;
+    transition: transform 0.3s;
+  }
+  .faq details[open] summary::after {
+    content: "−";
+    transform: rotate(180deg);
+  }
+  .faq details p {
+    margin-top: 14px;
+    font-size: 16px;
+    color: var(--text);
+    line-height: 1.6;
+    animation: fadeIn 0.3s ease-out;
+  }
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-4px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* FINAL CTA */
+  .final {
+    background: var(--navy);
+    color: var(--cream);
+    text-align: center;
+    padding: 70px 0;
+  }
+  .final h2 { color: var(--cream); font-size: 32px; }
+  .final p {
+    color: #d8d3c8;
+    font-size: 18px;
+    margin-bottom: 30px;
+  }
+
+  /* FOOTER */
+  footer {
+    background: var(--navy-dark);
+    color: #a8a295;
+    text-align: center;
+    padding: 36px 0;
+    font-size: 15px;
+  }
+  footer p { color: #a8a295; margin-bottom: 6px; }
+
+  /* MOBILE */
+  @media (max-width: 600px) {
+    .hero { padding: 60px 0 70px; }
+    .hero h1 { font-size: 30px; }
+    .hero .sub { font-size: 17px; }
+    section { padding: 50px 0; }
+    h2 { font-size: 24px; }
+    .tiles { grid-template-columns: 1fr; }
+    .stats { grid-template-columns: 1fr; }
+    .about { flex-direction: column; align-items: center; text-align: center; }
+    .btn { padding: 16px 28px; font-size: 16px; }
+    .price-main { font-size: 40px; }
+  }
+
+  /* RESPECT USER PREFERENCE */
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+    .reveal, .qualifiers li {
+      opacity: 1 !important;
+      transform: none !important;
+    }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="tagline">CBSE Class 10 Physics</div>
+    <h1>Taught by a teacher with a 100% board pass rate.</h1>
+    <p class="sub">A 16-hour live crash course that takes you through the full Class 10 Physics syllabus with a teacher who has prepared students for boards for 30 years. Classes in English, with Malayalam used when a concept needs it.</p>
+    <a href="[GOOGLE_FORM_URL]" class="btn">Join the free session on Dec 20</a>
+    <span class="btn-small-note">Free. One hour. No payment needed.</span>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section>
+  <div class="container reveal">
+    <div class="about">
+      <div class="about-photo"><img src="tresa.jpg" alt="Dr. Tresa Mini George"></div>
+      <div class="about-body">
+        <div class="about-name">Dr. Tresa Mini George</div>
+        <div class="about-cred">Physics teacher for 30 years. PhD in Psychology. 100% board pass rate.</div>
+        <p>I have taught Physics to over 6,000 students since 1997. Every student I prepared for public examinations has passed. I also hold a PhD in Psychology and am a certified MBCT practitioner, which means I know how students actually remember, and how they panic. Both go into every class.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHO THIS IS FOR -->
+<section>
+  <div class="container reveal">
+    <h2>This course is for you if…</h2>
+    <ul class="qualifiers">
+      <li>You are in CBSE Class 10 and your boards are in 2027.</li>
+      <li>Physics theory sometimes feels fine, but the numericals catch you out.</li>
+      <li>You are in Kerala, or in the Gulf, and want a teacher who actually finishes the syllabus before boards.</li>
+      <li>You want to stop memorising and start understanding Light, Electricity, Magnetism and the Human Eye.</li>
+      <li>You want a teacher who takes exam anxiety seriously, not as a joke.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- WHAT YOU GET -->
+<section>
+  <div class="container reveal">
+    <h2>What you get</h2>
+    <div class="tiles">
+      <div class="tile">
+        <h3>16 hours of live classes</h3>
+        <p>2 classes a week, 8 weeks. Covers the full CBSE Class 10 Physics syllabus in order.</p>
+      </div>
+      <div class="tile">
+        <h3>Recordings of every class</h3>
+        <p>Yours to rewatch until the CBSE board exam ends.</p>
+      </div>
+      <div class="tile">
+        <h3>Mock test and doubt clearing</h3>
+        <p>You bring the questions, we work through them together.</p>
+      </div>
+      <div class="tile">
+        <h3>Free "How to Learn" session</h3>
+        <p>Study methods, memory, and how to handle exam anxiety. Built on Dr. Tresa's MBCT background.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SCHEDULE -->
+<section>
+  <div class="container reveal">
+    <h2>When classes run</h2>
+    <div class="schedule-main">Wednesdays and Fridays, 7:00 to 8:00 PM IST</div>
+    <div class="schedule-sub">5:30 to 6:30 PM Gulf time</div>
+    <ul class="dates">
+      <li><strong>Free combined session:</strong> Saturday, Dec 20, 2026, 7:00 PM IST</li>
+      <li><strong>Paid course starts:</strong> Wednesday, Dec 24, 2026</li>
+      <li><strong>Paid course ends:</strong> Approximately Feb 18, 2027</li>
+    </ul>
+    <p style="margin-top: 20px; font-size: 16px; color: var(--muted);">All classes on Google Meet. Link sent after sign-up.</p>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section>
+  <div class="container reveal">
+    <h2 style="text-align: center;">Simple pricing</h2>
+    <div class="price-card">
+      <div class="price-free">Free session on Dec 20 &mdash; no cost</div>
+      <div class="price-main" id="priceMain"><span class="currency">₹</span>2,250</div>
+      <div class="price-sub">Full 15-hour paid course &nbsp;·&nbsp; ₹150 per hour</div>
+      <a href="[GOOGLE_FORM_URL]" class="btn">Sign up</a>
+    </div>
+    <p class="price-note">Pay once. No monthly fees. Payment is non-refundable once made. Full terms in the sign-up form.</p>
+  </div>
+</section>
+
+<!-- TRUST -->
+<section>
+  <div class="container reveal">
+    <h2 style="text-align: center;">Why parents trust Tresa</h2>
+    <div class="stats">
+      <div class="stat">
+        <span class="stat-num" data-count="30" data-suffix="+">0+</span>
+        <span class="stat-label">Years teaching Physics at CBSE schools</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num" data-count="6000" data-suffix="+">0+</span>
+        <span class="stat-label">Students mentored across her career</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num" data-count="100" data-suffix="%">0%</span>
+        <span class="stat-label">Public exam pass rate, every year</span>
+      </div>
+    </div>
+    <p class="trust-line">PhD in Psychology (Martin Luther Christian University). MBCT Practitioner. Published researcher on digital-age learning.</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section>
+  <div class="container reveal">
+    <h2>Common questions</h2>
+    <div class="faq">
+      <details>
+        <summary>What language are classes in?</summary>
+        <p>English, with Malayalam brought in when a concept needs an extra push. Any CBSE Class 10 student who follows English will follow these classes.</p>
+      </details>
+      <details>
+        <summary>What if I miss a class?</summary>
+        <p>Every class is recorded. You can watch the recording any time until your CBSE board exam ends.</p>
+      </details>
+      <details>
+        <summary>How do I pay from outside India?</summary>
+        <p>The sign-up form has a payment link that accepts international cards and UPI. If you are in the UAE, Qatar, Oman, or Saudi, pay with your card. The amount shows in your local currency at checkout.</p>
+      </details>
+      <details>
+        <summary>Can I attend only the free session and decide later?</summary>
+        <p>Yes. The Dec 20 session is free. There is no obligation after it.</p>
+      </details>
+      <details>
+        <summary>Is a parent required to attend?</summary>
+        <p>No. But we need a parent's WhatsApp number for class reminders and for the doubt-clearing group.</p>
+      </details>
+      <details>
+        <summary>What about refunds?</summary>
+        <p>Payment is non-refundable once made. If Dr. Tresa has to cancel or reschedule a class, we reschedule, we do not refund. Please attend the free session first to make sure the course is right for you.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final">
+  <div class="container">
+    <h2>Try one class. Then decide.</h2>
+    <p>The free session is on Saturday, Dec 20. No payment, no commitment.</p>
+    <a href="[GOOGLE_FORM_URL]" class="btn">Reserve my free seat</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <p>Contact: [Add WhatsApp number + email]</p>
+    <p>Based in Kerala, India. Teaching worldwide.</p>
+    <p>© 2026 Dr. Tresa Mini George</p>
+  </div>
+</footer>
+
+<script>
+  // Fade-up on scroll
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (!reduceMotion && 'IntersectionObserver' in window) {
+    var revealObserver = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in-view');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+
+    document.querySelectorAll('.reveal').forEach(function(el) {
+      revealObserver.observe(el);
+    });
+
+    // Qualifiers list stagger
+    var qualifierList = document.querySelector('.qualifiers');
+    if (qualifierList) {
+      var qObserver = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('in-view');
+            qObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.3 });
+      qObserver.observe(qualifierList);
+    }
+
+    // Stat counter
+    function animateCount(el) {
+      var target = parseInt(el.getAttribute('data-count'), 10);
+      var suffix = el.getAttribute('data-suffix') || '';
+      var duration = 1200;
+      var start = null;
+      function step(ts) {
+        if (!start) start = ts;
+        var progress = Math.min((ts - start) / duration, 1);
+        var eased = 1 - Math.pow(1 - progress, 3);
+        var current = Math.floor(eased * target);
+        el.textContent = current.toLocaleString('en-IN') + suffix;
+        if (progress < 1) requestAnimationFrame(step);
+        else el.textContent = target.toLocaleString('en-IN') + suffix;
+      }
+      requestAnimationFrame(step);
+    }
+
+    var statObserver = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+          animateCount(entry.target);
+          statObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.5 });
+
+    document.querySelectorAll('.stat-num').forEach(function(el) {
+      statObserver.observe(el);
+    });
+
+    // Price pulse
+    var priceEl = document.getElementById('priceMain');
+    if (priceEl) {
+      var priceObserver = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting) {
+            setTimeout(function() { priceEl.classList.add('pulse'); }, 200);
+            priceObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.6 });
+      priceObserver.observe(priceEl);
+    }
+  } else {
+    // No animations: show everything immediately
+    document.querySelectorAll('.reveal, .qualifiers').forEach(function(el) {
+      el.classList.add('in-view');
+    });
+    document.querySelectorAll('.stat-num').forEach(function(el) {
+      var target = parseInt(el.getAttribute('data-count'), 10);
+      var suffix = el.getAttribute('data-suffix') || '';
+      el.textContent = target.toLocaleString('en-IN') + suffix;
+    });
+  }
+</script>
+
+</body>
+</html>
