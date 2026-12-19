@@ -101,6 +101,27 @@
     box-shadow: 0 6px 16px rgba(201, 155, 60, 0.3);
   }
   .btn:active { transform: translateY(0); box-shadow: 0 2px 0 var(--gold-dark); }
+  .btn-row {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+  .btn.btn-wa {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: transparent;
+    color: var(--cream);
+    border: 2px solid var(--cream);
+    padding: 16px 30px;
+    box-shadow: none;
+  }
+  .btn.btn-wa:hover {
+    background: var(--cream);
+    color: var(--navy);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+  }
   .btn-small-note {
     display: block;
     font-size: 15px;
@@ -414,7 +435,7 @@
   }
 
   .final .wa-line {
-    margin: 24px 0 0;
+    margin: 36px 0 14px;
     font-size: 16px;
     color: #d8d3c8;
   }
@@ -491,7 +512,10 @@
     <div class="tagline">Physics Crash Course by Tresa Ma'am</div>
     <h1>Physics without the panic.</h1>
     <p class="sub">Most Class 10 students don't struggle with Physics because it is too hard. They struggle because they run out of time to understand it. A 16-hour live crash course that walks you through every chapter, calmly and clearly, with a teacher who has done this for 30 years.</p>
-    <a href="https://forms.gle/KJYDhQDpUN96q7JL6" class="btn">Join the free class on Dec 29</a>
+    <div class="btn-row">
+      <a href="https://forms.gle/KJYDhQDpUN96q7JL6" class="btn">Join the free class on Dec 29</a>
+      <a href="https://chat.whatsapp.com/DS0maxzyzFq4TRNqaXgcKG" class="btn btn-wa" target="_blank" rel="noopener"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg>Join our WhatsApp group</a>
+    </div>
     <span class="btn-small-note">Free. One hour. No payment needed.</span>
   </div>
 </section>
@@ -639,7 +663,8 @@
     <h2>Come to one class first. See if it feels right.</h2>
     <p>The free class is on Tuesday, Dec 29. No payment, no commitment.</p>
     <a href="https://forms.gle/KJYDhQDpUN96q7JL6" class="btn">Reserve my free seat</a>
-    <p class="wa-line">Already registered? <a href="https://chat.whatsapp.com/DS0maxzyzFq4TRNqaXgcKG">Join our WhatsApp group</a> for class reminders.</p>
+    <p class="wa-line">For class reminders and updates</p>
+    <a href="https://chat.whatsapp.com/DS0maxzyzFq4TRNqaXgcKG" class="btn btn-wa" target="_blank" rel="noopener"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg>Join our WhatsApp group</a><br>
     <div class="wa-qr">
       <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPYAAAD2CAIAAABqcO2fAAAGYElEQVR4Xu3csW0tNxQEUMtwLW7Cvbg49+ImXIBSRT83nH4mg4vLfU/jc+LdJblvQICDlT5+fH3+Ar1+7V0a/EfEKSfilBNxyok45UScciJOORGnnIhTTsQpJ+KUE3HKiTjlRJxyIk45EaeciFNOxCkn4pQTccqJOOVEnHIiTrnfttb3+x9/bj1q4J+///rprnM+5zWnZBXJWFuSsZJrTltv455khgm7OOVEnHIiTjkRp5yIU26tUZmd2We2eo/zzD47xc/uSjqfZKXJNUnrkqwiuWYmWcWMXZxyIk45EaeciFNOxCl3sVE5zU7NW6f45DlbM0yek8wnuSZpZu5JVvpk23ayi1NOxCkn4pQTccqJOOUebVSelPQMyTWJpFVIvhJJmoetOSddTQe7OOVEnHIiTjkRp5yIU662UTklvce79RXJnBNb6/qO7OKUE3HKiTjlRJxyIk65RxuVd/suYvbdyKydSLqRZD7JNafkrtmvM7vrSXZxyok45UScciJOORGn3MVGJekQnjRrFZL+JLlmq+VIxrr35u89+R67OOVEnHIiTjkRp5yIU+7jx9dn5RLvnf2TZmZm9r3HrGOZjfUd2cUpJ+KUE3HKiTjlRJxya41Kcq5PJM+ZtSVJh5CMPpPMOelqkmvezWvfvF2cciJOORGnnIhTTsQp9+JGJWkwZtecXttFvLZVSPqc5I0lkrGSt7HFLk45EaeciFNOxCkn4pR78f9RmbUcszP7vWbmlMwwmc9MMvrszc8kY93rWOzilBNxyok45UScciJOuRd/o5J0EbOzdtIqnGZn/6Qb2ZrP7I0lo8/e85bkHc7YxSkn4pQTccqJOOVEnHJv16gkjUHShMwk5/p77UTy5GTtySoSyXzudVBb7OKUE3HKiTjlRJxyIk65tUYlkZzQk8bglHQIyTWJ2XPu3TV7ciL5vV77ZUvCLk45EaeciFNOxCkn4pR78f9RSczO9clds2Zm6657ZmufmfU5s7tm7OKUE3HKiTjlRJxyIk65tUZldopP/mbkNPsuYnbXvdFnb2x2V7KK5Mmz3ysZ/R67OOVEnHIiTjkRp5yIU27tr362zuP3zuzJDBNbM9zqGZJ1zdqk5EuS2ejJk7fYxSkn4pQTccqJOOVEnHJr36gk/UByjt46ob/WrHVJ3k8iGX12zexX3lrXjF2cciJOORGnnIhTTsQpt9aoJCf0LUnrkrg352SGs9GTdiIZPXnOaXZXstLZVzQJuzjlRJxyIk45EaeciFPuG/zVz0zSKsxO+smTT/cag6TlSK5J+pMn17XFLk45EaeciFNOxCkn4pRb+0YlMesikrvOviJpMJInz8y6mqTTSFaa9CfJNYnkHW69jRm7OOVEnHIiTjkRp5yIU+5io7LVaSTP2eoiZs/ZahUSSRMyazBmq3h/dnHKiTjlRJxyIk45Eafc2l/9JJIz+2mrH0ieMxs9kfRCSVsye4eJZIanrfnMRk/YxSkn4pQTccqJOOVEnHKPNirJeTzpPWbXPDn6lqRnmPUwyTucSeb8JLs45UScciJOORGnnIhTbq1RSb5VmJ21Z0+e3ZVIGoxE8pxkFYl7/clpa6xZWk52ccqJOOVEnHIiTjkRp9za/1HZOv8mJ/QnbXUas/5k9lZnc37/sWbs4pQTccqJOOVEnHIiTrm1RmV2it+StAGzbyeSJ5/u9SfJk2dznq1idleyii12ccqJOOVEnHIiTjkRp9xao3LaOtcnZ/bZ6MkMk7N/ck0iaaWSXihZV2L2nNld99jFKSfilBNxyok45UScchcblVkTMutGZmMl7UTy5OQ55zXJXbPRZ5I+JzHrl2Z3JezilBNxyok45UScciJOuUcblSclX0okHULSeyRtwNZYybpmkpXOJO/nHrs45UScciJOORGnnIhTrrZROSWdxuyurZZja4b3upHvyC5OORGnnIhTTsQpJ+KUe7RR2WoenpTMOfkGY6vlSFqXZD7nNcmTk7fxbuzilBNxyok45UScciJOuYuNSnJCvydpFU5bc56NfkoajGTOyTWz0ZN3OFtFclfCLk45EaeciFNOxCkn4pT7+PH1Wb5E/t/s4pQTccqJOOVEnHIiTjkRp5yIU07EKSfilBNxyok45UScciJOORGnnIhTTsQpJ+KUE3HKiTjlRJxyIk45EaeciFPuX5BoC3/ng051AAAAAElFTkSuQmCC" width="164" height="164" alt="QR code to join the WhatsApp group">
       <span>Scan with your phone camera to join</span>
