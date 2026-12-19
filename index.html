@@ -305,7 +305,7 @@
   .price-sub {
     font-size: 16px;
     color: #d8d3c8;
-    margin-bottom: 30px;
+    margin-bottom: 0;
     position: relative;
   }
   .price-card .btn { display: inline-block; position: relative; }
@@ -411,6 +411,37 @@
     color: #d8d3c8;
     font-size: 18px;
     margin-bottom: 30px;
+  }
+
+  .final .wa-line {
+    margin: 24px 0 0;
+    font-size: 16px;
+    color: #d8d3c8;
+  }
+  .final .wa-line a {
+    color: var(--gold);
+    font-weight: 600;
+  }
+
+  .final .wa-qr {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-top: 24px;
+    padding: 16px 16px 12px;
+    background: #f5efe6;
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+  }
+  .final .wa-qr img { display: block; }
+  .final .wa-qr span {
+    font-size: 16px;
+    color: var(--navy);
+    font-weight: 600;
+  }
+  @media (max-width: 600px) {
+    .final .wa-qr { display: none; }
   }
 
   /* FOOTER */
@@ -542,7 +573,6 @@
       <div class="price-free">Free class on Dec 29 &mdash; no cost</div>
       <div class="price-main" id="priceMain"><span class="currency">₹</span>2,250</div>
       <div class="price-sub">Full 15-hour paid course &nbsp;·&nbsp; ₹150 per hour</div>
-      <a href="https://forms.gle/KJYDhQDpUN96q7JL6" class="btn">Sign up</a>
     </div>
     <p class="price-note">One payment, and you are in for the full course. We ask that you attend the free session first, so you are sure before you pay.</p>
   </div>
@@ -609,13 +639,19 @@
     <h2>Come to one class first. See if it feels right.</h2>
     <p>The free class is on Tuesday, Dec 29. No payment, no commitment.</p>
     <a href="https://forms.gle/KJYDhQDpUN96q7JL6" class="btn">Reserve my free seat</a>
+    <p class="wa-line">Already registered? <a href="https://chat.whatsapp.com/DS0maxzyzFq4TRNqaXgcKG">Join our WhatsApp group</a> for class reminders.</p>
+    <div class="wa-qr">
+      <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPYAAAD2CAIAAABqcO2fAAAGYElEQVR4Xu3csW0tNxQEUMtwLW7Cvbg49+ImXIBSRT83nH4mg4vLfU/jc+LdJblvQICDlT5+fH3+Ar1+7V0a/EfEKSfilBNxyok45UScciJOORGnnIhTTsQpJ+KUE3HKiTjlRJxyIk45EaeciFNOxCkn4pQTccqJOOVEnHIiTrnfttb3+x9/bj1q4J+///rprnM+5zWnZBXJWFuSsZJrTltv455khgm7OOVEnHIiTjkRp5yIU26tUZmd2We2eo/zzD47xc/uSjqfZKXJNUnrkqwiuWYmWcWMXZxyIk45EaeciFNOxCl3sVE5zU7NW6f45DlbM0yek8wnuSZpZu5JVvpk23ayi1NOxCkn4pQTccqJOOUebVSelPQMyTWJpFVIvhJJmoetOSddTQe7OOVEnHIiTjkRp5yIU662UTklvce79RXJnBNb6/qO7OKUE3HKiTjlRJxyIk65RxuVd/suYvbdyKydSLqRZD7JNafkrtmvM7vrSXZxyok45UScciJOORGn3MVGJekQnjRrFZL+JLlmq+VIxrr35u89+R67OOVEnHIiTjkRp5yIU+7jx9dn5RLvnf2TZmZm9r3HrGOZjfUd2cUpJ+KUE3HKiTjlRJxya41Kcq5PJM+ZtSVJh5CMPpPMOelqkmvezWvfvF2cciJOORGnnIhTTsQp9+JGJWkwZtecXttFvLZVSPqc5I0lkrGSt7HFLk45EaeciFNOxCkn4pR78f9RmbUcszP7vWbmlMwwmc9MMvrszc8kY93rWOzilBNxyok45UScciJOuRd/o5J0EbOzdtIqnGZn/6Qb2ZrP7I0lo8/e85bkHc7YxSkn4pQTccqJOOVEnHJv16gkjUHShMwk5/p77UTy5GTtySoSyXzudVBb7OKUE3HKiTjlRJxyIk65tUYlkZzQk8bglHQIyTWJ2XPu3TV7ciL5vV77ZUvCLk45EaeciFNOxCkn4pR78f9RSczO9clds2Zm6657ZmufmfU5s7tm7OKUE3HKiTjlRJxyIk65tUZldopP/mbkNPsuYnbXvdFnb2x2V7KK5Mmz3ysZ/R67OOVEnHIiTjkRp5yIU27tr362zuP3zuzJDBNbM9zqGZJ1zdqk5EuS2ejJk7fYxSkn4pQTccqJOOVEnHJr36gk/UByjt46ob/WrHVJ3k8iGX12zexX3lrXjF2cciJOORGnnIhTTsQpt9aoJCf0LUnrkrg352SGs9GTdiIZPXnOaXZXstLZVzQJuzjlRJxyIk45EaeciFPuG/zVz0zSKsxO+smTT/cag6TlSK5J+pMn17XFLk45EaeciFNOxCkn4pRb+0YlMesikrvOviJpMJInz8y6mqTTSFaa9CfJNYnkHW69jRm7OOVEnHIiTjkRp5yIU+5io7LVaSTP2eoiZs/ZahUSSRMyazBmq3h/dnHKiTjlRJxyIk45Eafc2l/9JJIz+2mrH0ieMxs9kfRCSVsye4eJZIanrfnMRk/YxSkn4pQTccqJOOVEnHKPNirJeTzpPWbXPDn6lqRnmPUwyTucSeb8JLs45UScciJOORGnnIhTbq1RSb5VmJ21Z0+e3ZVIGoxE8pxkFYl7/clpa6xZWk52ccqJOOVEnHIiTjkRp9za/1HZOv8mJ/QnbXUas/5k9lZnc37/sWbs4pQTccqJOOVEnHIiTrm1RmV2it+StAGzbyeSJ5/u9SfJk2dznq1idleyii12ccqJOOVEnHIiTjkRp9xao3LaOtcnZ/bZ6MkMk7N/ck0iaaWSXihZV2L2nNld99jFKSfilBNxyok45UScchcblVkTMutGZmMl7UTy5OQ55zXJXbPRZ5I+JzHrl2Z3JezilBNxyok45UScciJOuUcblSclX0okHULSeyRtwNZYybpmkpXOJO/nHrs45UScciJOORGnnIhTrrZROSWdxuyurZZja4b3upHvyC5OORGnnIhTTsQpJ+KUe7RR2WoenpTMOfkGY6vlSFqXZD7nNcmTk7fxbuzilBNxyok45UScciJOuYuNSnJCvydpFU5bc56NfkoajGTOyTWz0ZN3OFtFclfCLk45EaeciFNOxCkn4pT7+PH1Wb5E/t/s4pQTccqJOOVEnHIiTjkRp5yIU07EKSfilBNxyok45UScciJOORGnnIhTTsQpJ+KUE3HKiTjlRJxyIk45EaeciFPuX5BoC3/ng051AAAAAElFTkSuQmCC" width="164" height="164" alt="QR code to join the WhatsApp group">
+      <span>Scan with your phone camera to join</span>
+    </div>
   </div>
 </section>
 
 <!-- FOOTER -->
 <footer>
   <div class="container">
-    <p>Contact: [Add WhatsApp number + email]</p>
+    <p>Email: <a href="mailto:drtresa26@gmail.com" style="color:inherit">drtresa26@gmail.com</a></p>
+    <p>WhatsApp: <a href="https://chat.whatsapp.com/DS0maxzyzFq4TRNqaXgcKG" style="color:inherit">Join our WhatsApp group</a></p>
     <p>Based in Kerala, India. Teaching worldwide.</p>
     <p>© 2026 Dr. Tresa Mini George</p>
   </div>
